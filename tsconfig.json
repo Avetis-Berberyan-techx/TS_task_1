@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* Project structure */
+    "rootDir": "./src",
+    "outDir": "./src1",
+
+    /* Language & runtime */
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+
+    /* Node environment */
+    // "types": ["node"],
+
+    /* Output quality */
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false,
+
+    /* Type safety (MAX) */
+    "strict": false,
+    "noEmitOnError": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "useUnknownInCatchVariables": true,
+
+    /* Correctness */
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true
+  }
+}
